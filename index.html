@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100713">
+<title>For Nafiya Madam ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+:root{
+ --pink:#ff82b7;
+ --gold:#e9c68b;
+ --purple:#a77bff;
+ --bg:#0c0710;
+}
+
+html{scroll-behavior:smooth}
+
+body{
+ background:var(--bg);
+ color:#fff;
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+
+button{font-family:inherit;cursor:pointer}
+
+#particles{
+ position:fixed;
+ inset:0;
+ z-index:0;
+ overflow:hidden;
+ pointer-events:none;
+}
+
+.particle{
+ position:absolute;
+ bottom:-40px;
+ animation:floatUp linear forwards;
+ opacity:.8;
+}
+
+@keyframes floatUp{
+ to{
+  transform:translateY(-115vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+.ambient{
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ pointer-events:none;
+ background:
+ radial-gradient(ellipse at 15% 15%,#83174c55,transparent 45%),
+ radial-gradient(ellipse at 85% 80%,#57208a55,transparent 45%),
+ #0c0710;
+}
+
+.stars{
+ position:fixed;
+ inset:0;
+ z-index:-1;
+ pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,#fff,transparent),
+ radial-gradient(1px 1px at 70% 50%,#ffb5d5,transparent),
+ radial-gradient(2px 2px at 80% 20%,#fff,transparent),
+ radial-gradient(1px 1px at 40% 80%,#fff,transparent);
+ background-size:200px 200px;
+ animation:starMove 25s linear infinite;
+}
+
+@keyframes starMove{
+ to{background-position:200px 200px}
+}
+
+/* INTRO */
+
+#intro{
+ position:fixed;
+ inset:0;
+ z-index:100;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:25px;
+ text-align:center;
+ background:
+ radial-gradient(circle at center,#42142f,#100713 70%);
+ transition:1s;
+}
+
+#intro.hide{
+ opacity:0;
+ visibility:hidden;
+}
+
+.intro-box{
+ max-width:600px;
+ animation:appear 1.5s ease;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(40px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.intro-heart{
+ font-size:80px;
+ color:#ff83b7;
+ filter:drop-shadow(0 0 30px #ff4799);
+ animation:beat 1.5s infinite;
+}
+
+@keyframes beat{
+ 50%{transform:scale(1.2)}
+}
+
+.script{
+ font-family:"Great Vibes",cursive;
+ color:#ff91c3;
+}
+
+.intro-box h1{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(55px,10vw,95px);
+ margin:20px 0;
+ color:#ff9ac9;
+}
+
+.intro-box p{
+ color:#e0c9d8;
+ line-height:2;
+ font-size:13px;
+}
+
+.btn{
+ border:1px solid #ff9ac9;
+ border-radius:50px;
+ padding:15px 32px;
+ background:linear-gradient(135deg,#e84391,#873ed0);
+ color:white;
+ margin-top:30px;
+ box-shadow:0 0 30px #ff5caa66;
+ transition:.3s;
+}
+
+.btn:hover{
+ transform:translateY(-5px) scale(1.04);
+ box-shadow:0 0 45px #ff5caa99;
+}
+
+/* NAVBAR */
+
+nav{
+ position:relative;
+ z-index:5;
+ padding:20px 8%;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ border-bottom:1px solid #ffffff16;
+ background:#ffffff05;
+ backdrop-filter:blur(15px);
+}
+
+.logo{
+ font-family:"Great Vibes",cursive;
+ font-size:30px;
+ color:#ff9ac9;
+}
+
+.nav-links{
+ display:flex;
+ gap:24px;
+}
+
+.nav-links a{
+ color:#dfc7d7;
+ text-decoration:none;
+ font-size:11px;
+ transition:.3s;
+}
+
+.nav-links a:hover{color:#ff91c3}
+
+/* HERO */
+
+section{position:relative;z-index:1}
+
+.hero{
+ min-height:95vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:80px 20px;
+}
+
+.hero-inner{max-width:850px}
+
+.tag{
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:5px;
+}
+
+.hero h1{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(75px,13vw,140px);
+ color:#ff8dbc;
+ margin:25px 0;
+ text-shadow:0 0 45px #ff519955;
+}
+
+.hero h2{
+ font-family:"Playfair Display",serif;
+ font-size:clamp(18px,4vw,32px);
+ font-weight:400;
+ margin-bottom:25px;
+}
+
+.hero p{
+ max-width:600px;
+ margin:auto;
+ color:#d5c1d0;
+ line-height:2.2;
+ font-size:14px;
+}
+
+.hero .btn{margin-top:40px}
+
+.scroll{
+ margin-top:65px;
+ color:#ff9ac9;
+ letter-spacing:4px;
+ font-size:10px;
+ animation:down 2s infinite;
+}
+
+@keyframes down{
+ 50%{transform:translateY(10px)}
+}
+
+/* SECTIONS */
+
+.section{
+ padding:110px 8%;
+ text-align:center;
+}
+
+.label{
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:5px;
+ margin-bottom:22px;
+}
+
+.heading{
+ font-family:"Great Vibes",cursive;
+ color:#ff9ac9;
+ font-size:clamp(50px,8vw,85px);
+ margin-bottom:20px;
+}
+
+.description{
+ max-width:650px;
+ margin:0 auto 45px;
+ font-size:13px;
+ line-height:2.2;
+ color:#d2bbcf;
+}
+
+/* GLASS CARD */
+
+.glass{
+ max-width:760px;
+ margin:auto;
+ padding:55px 35px;
+ border:1px solid #ffffff25;
+ border-radius:25px;
+ background:linear-gradient(145deg,#ffffff12,#ffffff04);
+ backdrop-filter:blur(20px);
+ box-shadow:0 20px 80px #0006;
+ transition:transform .2s;
+}
+
+.glass .icon{
+ font-size:55px;
+ color:#ff8ebc;
+ margin-bottom:25px;
+}
+
+.glass h3{
+ font-family:"Playfair Display",serif;
+ font-size:27px;
+ font-weight:400;
+ margin-bottom:25px;
+}
+
+.glass p{
+ color:#decbd8;
+ font-size:13px;
+ line-height:2.4;
+}
+
+/* LETTER */
+
+.letter{
+ max-width:800px;
+ margin:auto;
+ text-align:left;
+ padding:50px;
+ border:1px solid #d9b77b55;
+ background:linear-gradient(135deg,#241323,#160c1d);
+ border-radius:8px;
+ box-shadow:0 20px 60px #0005;
+}
+
+.letter h3{
+ font-family:"Great Vibes",cursive;
+ font-size:45px;
+ color:#ff9ac9;
+ margin-bottom:25px;
+}
+
+.letter p{
+ color:#dfcad9;
+ font-size:13px;
+ line-height:2.4;
+ margin-bottom:15px;
+}
+
+.signature{
+ text-align:right;
+ font-family:"Great Vibes",cursive;
+ font-size:35px;
+ color:#ff9ac9;
+ margin-top:30px;
+}
+
+/* FEELINGS */
+
+.grid{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ max-width:1000px;
+ margin:auto;
+}
+
+.card{
+ padding:40px 22px;
+ background:linear-gradient(145deg,#3a172e,#1a1025);
+ border:1px solid #ffffff1d;
+ border-radius:20px;
+ transition:.4s;
+}
+
+.card:hover{
+ transform:translateY(-12px);
+ border-color:#ff8cba;
+ box-shadow:0 20px 50px #ff5caa22;
+}
+
+.card .emoji{
+ font-size:42px;
+ margin-bottom:20px;
+}
+
+.card h3{
+ font-family:"Playfair Display",serif;
+ font-size:23px;
+ color:#ffacd0;
+ margin-bottom:15px;
+}
+
+.card p{
+ font-size:12px;
+ color:#d1bed0;
+ line-height:2;
+}
+
+/* CONFESSION */
+
+.confession{
+ padding:130px 20px;
+ text-align:center;
+ background:radial-gradient(ellipse,#43172f,#100713 75%);
+}
+
+.confession-box{
+ max-width:800px;
+ margin:auto;
+}
+
+.confession h2{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(55px,10vw,105px);
+ color:#ff8ebc;
+ margin:25px 0;
+}
+
+.confession p{
+ color:#dec9d9;
+ line-height:2.3;
+ font-size:13px;
+}
+
+.question{
+ font-family:"Playfair Display",serif;
+ font-size:clamp(22px,5vw,36px);
+ margin:35px 0 20px;
+}
+
+.answers{
+ display:flex;
+ justify-content:center;
+ gap:20px;
+ flex-wrap:wrap;
+ margin-top:35px;
+}
+
+.answer{
+ padding:17px 35px;
+ border-radius:50px;
+ font-weight:600;
+ border:0;
+ transition:.3s;
+}
+
+.yes{
+ color:white;
+ background:linear-gradient(135deg,#ff499a,#963de0);
+ box-shadow:0 0 30px #ff499a55;
+}
+
+.yes:hover{transform:scale(1.1)}
+
+.maybe{
+ color:white;
+ background:#ffffff10;
+ border:1px solid #ffffff35;
+}
+
+#result{
+ display:none;
+ max-width:550px;
+ margin:45px auto 0;
+ padding:40px 25px;
+ background:#ffffff0c;
+ border:1px solid #ff9ac966;
+ border-radius:25px;
+ animation:appear 1s ease;
+}
+
+#result .result-heart{
+ font-size:65px;
+ margin-bottom:15px;
+}
+
+#result h3{
+ font-family:"Great Vibes",cursive;
+ font-size:55px;
+ color:#ff9ac9;
+ margin-bottom:15px;
+}
+
+/* FOOTER */
+
+footer{
+ position:relative;
+ z-index:1;
+ padding:50px 20px;
+ text-align:center;
+ border-top:1px solid #ffffff18;
+}
+
+footer h3{
+ font-family:"Great Vibes",cursive;
+ font-size:38px;
+ color:#ff9ac9;
+}
+
+footer p{
+ color:#ad9aad;
+ font-size:11px;
+ line-height:2;
+ margin-top:10px;
+}
+
+.music{
+ position:fixed;
+ z-index:20;
+ bottom:22px;
+ right:22px;
+ height:50px;
+ width:50px;
+ border-radius:50%;
+ background:linear-gradient(135deg,#ff559c,#9446c9);
+ color:white;
+ border:1px solid #ffffff55;
+ font-size:20px;
+ box-shadow:0 0 25px #ff559c66;
+}
+
+/* REVEAL */
+
+.reveal{
+ opacity:0;
+ transform:translateY(45px);
+ transition:1s ease;
+}
+
+.reveal.visible{
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+ nav{padding:18px 5%}
+
+ .logo{font-size:24px}
+
+ .nav-links{gap:10px}
+
+ .nav-links a{font-size:9px}
+
+ .section{padding:85px 6%}
+
+ .grid{grid-template-columns:1fr}
+
+ .glass{padding:38px 22px}
+
+ .letter{padding:30px 22px}
+
+ .hero{min-height:85vh}
+
+ .answers{flex-direction:column;align-items:center}
+
+ .answer{width:230px}
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient"></div>
+<div class="stars"></div>
+<div id="particles"></div>
+
+<!-- OPENING -->
+
+<div id="intro">
+ <div class="intro-box">
+
+  <div class="intro-heart">♥</div>
+
+  <div class="tag">A SPECIAL SURPRISE</div>
+
+  <h1>For Nafiya Madam</h1>
+
+  <p>
+   কিছু কথা আছে, যা অনেকদিন ধরে মনের মধ্যে জমে আছে।<br>
+   Today, this little surprise is especially for you.
+  </p>
+
+  <button class="btn" onclick="openSurprise()">
+   Open Your Surprise ♡
+  </button>
+
+ </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+ <div class="logo">For Nafiya Madam ♡</div>
+
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#story">Story</a>
+  <a href="#letter">Letter</a>
+  <a href="#confession">Surprise</a>
+ </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+ <div class="hero-inner">
+
+  <div class="tag">A LITTLE STORY FROM THE HEART</div>
+
+  <h1>Nafiya Madam</h1>
+
+  <h2>Someone Truly Special ❤️</h2>
+
+  <p>
+   Dear Nafiya Madam, this little website
+   is not just a collection of words.
+   It's a small attempt to express
+   something that has been in my heart.
+
+   <br><br>
+
+   প্রিয় নাফিয়া ম্যাডাম,
+   এই ছোট্ট ওয়েবসাইটটি শুধু কিছু কথার সমষ্টি নয়।
+   এটি আমার মনের কিছু অনুভূতি প্রকাশের
+   একটি ছোট্ট চেষ্টা।
+  </p>
+
+  <button class="btn"
+   onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+   Explore My Feelings ↓
+  </button>
+
+  <div class="scroll">SCROLL TO DISCOVER</div>
+
+ </div>
+</section>
+
+<!-- STORY -->
+
+<section class="section reveal" id="story">
+
+ <div class="label">CHAPTER 01 · A LITTLE STORY</div>
+
+ <h2 class="heading">How Special You Are</h2>
+
+ <p class="description">
+  Some people enter our thoughts without any reason.
+  কিছু মানুষ অজান্তেই মনের মধ্যে বিশেষ জায়গা করে নেয়।
+ </p>
+
+ <div class="glass">
+
+  <div class="icon">♡</div>
+
+  <h3>Dear Nafiya Madam...</h3>
+
+  <p>
+   I don't know exactly when it happened.
+   Maybe it was your smile, your words,
+   or simply the way you make ordinary moments
+   feel a little more beautiful.
+
+   <br><br>
+
+   জানি না ঠিক কখন থেকে এমনটা হয়েছে।
+   হয়তো আপনার হাসি, আপনার কথা,
+   কিংবা আপনার সুন্দর ব্যক্তিত্বের কারণেই
+   আপনি আমার কাছে বিশেষ হয়ে উঠেছেন।
+
+   <br><br>
+
+   Sometimes, a person doesn't even realize
+   how special they are to someone else.
+  </p>
+
+ </div>
+</section>
+
+<!-- FEELINGS -->
+
+<section class="section reveal">
+
+ <div class="label">CHAPTER 02 · LITTLE FEELINGS</div>
+
+ <h2 class="heading">Beautiful Little Things</h2>
+
+ <p class="description">
+  Three little things that make someone special.
+ </p>
+
+ <div class="grid">
+
+  <div class="card">
+   <div class="emoji">🌹</div>
+   <h3>Your Smile</h3>
+   <p>
+    A beautiful smile can brighten an ordinary day.
+    আপনার হাসি অনেক সুন্দর একটি অনুভূতি।
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">✨</div>
+   <h3>Your Presence</h3>
+   <p>
+    Some people make everything feel special.
+    আপনার উপস্থিতি সত্যিই বিশেষ।
+   </p>
+  </div>
+
+  <div class="card">
+   <div class="emoji">💗</div>
+   <h3>My Feelings</h3>
+   <p>
+    Simple, honest and from the heart.
+    মনের গভীর থেকে আসা কিছু সত্যিকারের অনুভূতি।
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<!-- SPECIAL LETTER -->
+
+<section class="section reveal" id="letter">
+
+ <div class="label">CHAPTER 03 · A PERSONAL LETTER</div>
+
+ <h2 class="heading">A Letter For You</h2>
+
+ <p class="description">
+  A few words I wanted you to read.
+ </p>
+
+ <div class="letter">
+
+  <h3>Dear Nafiya Madam,</h3>
+
+  <p>
+   I have wanted to express these feelings
+   for a little while.
+  </p>
+
+  <p>
+   You are someone I admire and respect.
+   There is something genuinely beautiful
+   about your personality that makes you memorable.
+  </p>
+
+  <p>
+   I don't want to make any big promises
+   or put any pressure on you.
+   I simply wanted to be honest
+   and let you know how I feel.
+  </p>
+
+  <p>
+   আপনি আমার কাছে একজন সম্মানিত ও বিশেষ মানুষ।
+   আপনার প্রতি আমার ভালো লাগাটা খুবই আন্তরিক।
+   কোনো প্রত্যাশা বা চাপ দেওয়ার জন্য নয়,
+   শুধু মনের কথাটা সুন্দরভাবে জানাতে চেয়েছি।
+  </p>
+
+  <p>
+   Whatever your response may be,
+   I will always respect your feelings.
+  </p>
+
+  <div class="signature">
+   With Respect ♡
+  </div>
+
+ </div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="section reveal">
+
+ <div class="label">CHAPTER 04 · ONE BEAUTIFUL THOUGHT</div>
+
+ <h2 class="heading">A Little Poetry</h2>
+
+ <div class="glass">
+
+  <div class="icon">❝</div>
+
+  <p style="font-family:'Playfair Display',serif;font-size:22px">
+   "Some people are not just part of a moment,
+   they become a beautiful memory."
+  </p>
+
+  <br>
+
+  <p>
+   কিছু মানুষ শুধু একটি মুহূর্তের অংশ নয়,
+   তারা হয়ে ওঠে এক সুন্দর স্মৃতি।
+  </p>
+
+  <div class="icon" style="margin-top:25px">♡</div>
+
+ </div>
+</section>
+
+<!-- FINAL PROPOSAL -->
+
+<section class="confession reveal" id="confession">
+
+ <div class="confession-box">
+
+  <div class="tag">THE FINAL CHAPTER · MY CONFESSION</div>
+
+  <h2>One Last Question...</h2>
+
+  <p>
+   Dear Nafiya Madam,
+   I have something simple but special to ask you.
+
+   <br><br>
+
+   প্রিয় নাফিয়া ম্যাডাম,
+   আপনাকে একটা ছোট্ট কিন্তু বিশেষ প্রশ্ন করতে চাই।
+  </p>
+
+  <h2>Would You Like To Know Me Better? ❤️</h2>
+
+  <p>
+   I would love the chance to know you better,
+   if you feel comfortable with that.
+
+   <br><br>
+
+   আপনি যদি স্বাচ্ছন্দ্য বোধ করেন,
+   তাহলে আমরা কি একে অপরকে আরও ভালোভাবে জানতে পারি?
+  </p>
+
+  <div class="answers">
+
+   <button class="answer yes" onclick="answerYes()">
+    YES ❤️
+   </button>
+
+   <button class="answer maybe" onclick="answerMaybe()">
+    Maybe Later 🌸
+   </button>
+
+  </div>
+
+  <div id="result">
+
+   <div class="result-heart" id="resultIcon">❤️</div>
+
+   <h3 id="resultTitle">Thank You!</h3>
+
+   <p id="resultText">
+    Thank you for making this moment special.
+   </p>
+
+   <button class="btn" onclick="celebrate()">
+    A Little More Magic ✨
+   </button>
+
+  </div>
+
+ </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+ <h3>For Nafiya Madam ♡</h3>
+
+ <p>
+  A little surprise, a sincere feeling,
+  and a beautiful memory.
+
+  <br>
+
+  Made with care and respect. ❤️
+ </p>
+
+ <p style="margin-top:20px">
+  © 2026 · A Little Confession
+ </p>
+
+</footer>
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">
+ ♫
+</button>
+
+<script>
+
+/* OPENING */
+
+function openSurprise(){
+
+ document.getElementById("intro").classList.add("hide");
+
+}
+
+
+/* FLOATING HEARTS AND ROSES */
+
+function createParticle(){
+
+ const el=document.createElement("div");
+
+ const icons=["♥","♡","🌹","✦","✨"];
+
+ el.className="particle";
+
+ el.textContent=icons[
+  Math.floor(Math.random()*icons.length)
+ ];
+
+ el.style.left=Math.random()*100+"vw";
+
+ el.style.fontSize=(12+Math.random()*22)+"px";
+
+ const duration=5+Math.random()*6;
+
+ el.style.animationDuration=duration+"s";
+
+ document.getElementById("particles").appendChild(el);
+
+ setTimeout(()=>el.remove(),duration*1000);
+
+}
+
+setInterval(createParticle,450);
+
+
+/* SCROLL ANIMATION */
+
+const observer=new IntersectionObserver(entries=>{
+
+ entries.forEach(entry=>{
+
+  if(entry.isIntersecting){
+
+   entry.target.classList.add("visible");
+
+  }
+
+ });
+
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+
+ observer.observe(el);
+
+});
+
+
+/* YES RESPONSE */
+
+function answerYes(){
+
+ const result=document.getElementById("result");
+
+ document.getElementById("resultIcon").textContent="💗";
+
+ document.getElementById("resultTitle").textContent=
+ "A Beautiful Beginning!";
+
+ document.getElementById("resultText").textContent=
+ "Thank you, Nafiya Madam! It would be wonderful to get to know each other better, one step at a time. ❤️";
+
+ result.style.display="block";
+
+ celebrate();
+
+ result.scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+
+}
+
+
+/* MAYBE LATER RESPONSE */
+
+function answerMaybe(){
+
+ const result=document.getElementById("result");
+
+ document.getElementById("resultIcon").textContent="🌸";
+
+ document.getElementById("resultTitle").textContent=
+ "Thank You, Nafiya Madam!";
+
+ document.getElementById("resultText").textContent=
+ "Thank you for reading my little confession. Take all the time you need. Your feelings and choices will always be respected. ❤️";
+
+ result.style.display="block";
+
+ result.scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+
+}
+
+
+/* CELEBRATION */
+
+function celebrate(){
+
+ for(let i=0;i<70;i++){
+
+  setTimeout(createParticle,i*60);
+
+ }
+
+}
+
+
+/* OPTIONAL GENERATED TONE */
+
+let audioContext=null;
+let oscillator=null;
+let gain=null;
+let playing=false;
+
+function toggleMusic(){
+
+ const btn=document.getElementById("musicBtn");
+
+ const AudioClass=window.AudioContext||window.webkitAudioContext;
+
+ if(!AudioClass)return;
+
+ if(!audioContext){
+
+  audioContext=new AudioClass();
+
+ }
+
+ if(audioContext.state==="suspended"){
+  audioContext.resume();
+ }
+
+ if(!playing){
+
+  oscillator=audioContext.createOscillator();
+
+  gain=audioContext.createGain();
+
+  oscillator.type="sine";
+
+  oscillator.frequency.value=261.63;
+
+  gain.gain.value=0.018;
+
+  oscillator.connect(gain);
+
+  gain.connect(audioContext.destination);
+
+  oscillator.start();
+
+  playing=true;
+
+  btn.textContent="Ⅱ";
+
+ }else{
+
+  if(oscillator){
+
+   oscillator.stop();
+
+   oscillator=null;
+
+  }
+
+  playing=false;
+
+  btn.textContent="♫";
+
+ }
+
+}
+
+</script>
+
+</body>
+</html>
